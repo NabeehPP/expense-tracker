@@ -55,4 +55,6 @@ export function createApp(deps = {}) {
   });
 
   return app;
+
+  export default createApp();
 }
